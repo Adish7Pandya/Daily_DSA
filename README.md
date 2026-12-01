@@ -78,4 +78,9 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0206-reverse-linked-list) |
+| [0707-design-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
