@@ -7,6 +7,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0053-maximum-subarray) |
+| [0088-merge-sorted-array](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0118-pascals-triangle) |
 | [0704-binary-search](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0704-binary-search) |
 | [1854-maximum-population-year](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/1854-maximum-population-year) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0125-valid-palindrome) |
 | [0876-middle-of-the-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0876-middle-of-the-linked-list) |
 ## String
@@ -85,4 +87,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0707-design-linked-list) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
