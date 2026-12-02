@@ -22,6 +22,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0125-valid-palindrome) |
+| [0876-middle-of-the-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0876-middle-of-the-linked-list) |
 ## String
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
