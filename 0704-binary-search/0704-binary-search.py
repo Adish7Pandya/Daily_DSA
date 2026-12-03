@@ -1,15 +1,15 @@
 class Solution:
     def search(self, nums: list[int], target: int) -> int:
-      
-        left = 0
-        right = len(nums)-1
-       
-        while left<=right:
-            mid = (left+right)//2  
-            if nums[mid] > target:
-                right = mid-1
+        left, right = 0, len(nums) - 1
+        
+        while left <= right:
+            mid = (left + right) // 2
+            
+            if nums[mid] == target:
+                return mid          # Found the index
             elif nums[mid] < target:
-                left = mid +1
+                left = mid + 1      # Search right half
             else:
-                return mid
-        return -1        
+                right = mid - 1     # Search left half
+                
+        return -1                     # Target not found
