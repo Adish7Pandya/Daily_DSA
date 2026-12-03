@@ -105,4 +105,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0141-linked-list-cycle) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
