@@ -47,6 +47,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0155-min-stack) |
 ## Hash Table
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0155-min-stack) |
 | [0707-design-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0707-design-linked-list) |
 ## Sorting
 |  |
