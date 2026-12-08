@@ -111,4 +111,20 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0020-valid-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
