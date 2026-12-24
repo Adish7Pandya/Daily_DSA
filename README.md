@@ -64,6 +64,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0342-power-of-four) |
 ## Bit Manipulation
@@ -127,4 +128,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0226-invert-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
