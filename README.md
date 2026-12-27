@@ -37,6 +37,7 @@ A collection of LeetCode questions
 | [0424-longest-repeating-character-replacement](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [3894-traffic-signal-color](https://github.com/Adish7Pandya/Daily_DSA/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions
 | [0319-bulb-switcher](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0342-power-of-four) |
+| [3894-traffic-signal-color](https://github.com/Adish7Pandya/Daily_DSA/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -141,4 +143,5 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
+| [3894-traffic-signal-color](https://github.com/Adish7Pandya/Daily_DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
