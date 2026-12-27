@@ -26,6 +26,7 @@ A collection of LeetCode questions
 | [0125-valid-palindrome](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0876-middle-of-the-linked-list) |
 ## String
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions
 | [0020-valid-parentheses](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Divide and Conquer
 |  |
@@ -49,6 +51,7 @@ A collection of LeetCode questions
 | ------- |
 | [0020-valid-parentheses](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0155-min-stack) |
+| [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Hash Table
 |  |
@@ -134,4 +137,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
