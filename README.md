@@ -9,6 +9,7 @@ A collection of LeetCode questions
 | [0053-maximum-subarray](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0118-pascals-triangle) |
+| [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0704-binary-search) |
 | [1854-maximum-population-year](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/1854-maximum-population-year) |
 ## Counting
@@ -52,6 +53,7 @@ A collection of LeetCode questions
 | ------- |
 | [0020-valid-parentheses](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Hash Table
@@ -61,6 +63,7 @@ A collection of LeetCode questions
 | [0141-linked-list-cycle](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
 ## Sliding Window
 |  |
 | ------- |
@@ -149,4 +152,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0278-first-bad-version) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
