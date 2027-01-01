@@ -91,6 +91,7 @@ A collection of LeetCode questions
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0704-binary-search) |
 ## Linked List
 |  |
@@ -144,4 +145,8 @@ A collection of LeetCode questions
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [3894-traffic-signal-color](https://github.com/Adish7Pandya/Daily_DSA/tree/master/3894-traffic-signal-color) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
