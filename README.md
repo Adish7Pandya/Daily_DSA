@@ -39,6 +39,7 @@ A collection of LeetCode questions
 | [0424-longest-repeating-character-replacement](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Adish7Pandya/Daily_DSA/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions
 | [0160-intersection-of-two-linked-lists](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
