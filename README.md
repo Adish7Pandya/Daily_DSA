@@ -11,6 +11,7 @@ A collection of LeetCode questions
 | [0118-pascals-triangle](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0118-pascals-triangle) |
 | [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0739-daily-temperatures) |
 | [1854-maximum-population-year](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/1854-maximum-population-year) |
 ## Counting
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions
 | [0020-valid-parentheses](https://github.com/Adish7Pandya/Leetcode-prac-/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adish7Pandya/Daily_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Hash Table
@@ -156,4 +158,5 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Adish7Pandya/Daily_DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
